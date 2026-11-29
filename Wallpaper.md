@@ -1,5 +1,7 @@
 ## Wallpaper List
 
+2026-11-29 | [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg) 
+
 2026-11-28 | [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) 
 
 2026-11-27 | [Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg) 
