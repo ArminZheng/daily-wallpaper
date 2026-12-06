@@ -1,5 +1,7 @@
 ## Wallpaper List
 
+2026-12-06 | [Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg) 
+
 2026-12-05 | [Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg) 
 
 2026-12-04 | [Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg) 
