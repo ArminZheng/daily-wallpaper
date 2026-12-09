@@ -1,5 +1,7 @@
 ## Wallpaper List
 
+2026-12-09 | [Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) 
+
 2026-12-08 | [Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) 
 
 2026-12-07 | [American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg) 
