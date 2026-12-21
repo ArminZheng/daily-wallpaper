@@ -1,5 +1,7 @@
 ## Wallpaper List
 
+2026-12-21 | [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg) 
+
 2026-12-20 | [Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg) 
 
 2026-12-19 | [Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg) 
