@@ -1,5 +1,7 @@
 ## Wallpaper List
 
+2026-12-23 | [The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg) 
+
 2026-12-22 | [Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg) 
 
 2026-12-21 | [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg) 
